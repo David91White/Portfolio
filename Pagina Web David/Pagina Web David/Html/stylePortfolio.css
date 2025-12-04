@@ -1,0 +1,210 @@
+/* ===== Estilos generales ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #e0e0e0;
+  background: linear-gradient(120deg, #000814, #33003d);
+  background-size: 200% 200%;
+  animation: fondo 8s ease infinite;
+  scroll-behavior: smooth;
+}
+
+@keyframes fondo {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== Header y navegación ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.7);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(6px);
+}
+
+header h1 {
+  color: #d4a200;
+  font-size: 1.5rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #d4a200;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+/* ===== Secciones ===== */
+.seccion {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.seccion.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  color: #d4a200;
+  margin-bottom: 1rem;
+}
+
+/* ===== Sobre mí ===== */
+#sobre-mi .contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.foto-perfil {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 3px solid #d4a200;
+  box-shadow: 0 0 15px #d4a200;
+  transition: transform 0.3s ease;
+}
+.foto-perfil:hover {
+  transform: scale(1.05);
+}
+
+.texto {
+  max-width: 500px;
+  text-align: left;
+}
+
+/* ===== Proyectos ===== */
+.proyectos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 1.5rem;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.proyecto {
+  background: #0a0a12;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 0 10px #0ff3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proyecto:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px #d4a200;
+}
+
+.proyecto img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+}
+
+/* ===== Botón de contacto ===== */
+.btn-contacto {
+  background: #d4a200;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.btn-contacto:hover {
+  background: #d4a200;
+  box-shadow: 0 0 15px #d4a200;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #aaa;
+  font-size: 0.9rem;
+}
+/* ===== Secciones de video ===== */
+.video-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 900px;
+  position: relative;
+}
+
+.video-container video,
+.video-container iframe {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Espaciado y estilo general */
+#video-local h2,
+#video-youtube h2 {
+  color: #00bcd4;
+  text-align: center;
+}
+
+#video-local p,
+#video-youtube p {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+#informes {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-informes {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background: #0a1b3d; /* azul oscuro */
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  border: 2px solid #1e4fff;
+}
+
+.btn-informes:hover {
+  background: #1e4fff; /* azul más vivo */
+  transform: scale(1.06);
+  box-shadow: 0 0 12px rgba(0, 123, 255, 0.6);
+}
